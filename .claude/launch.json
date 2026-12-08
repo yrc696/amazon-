@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "web-demo",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "streamlit", "run", "web.py", "--server.port", "8501", "--server.headless", "true", "--", "--demo"],
+      "port": 8501
+    }
+  ]
+}

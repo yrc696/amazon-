@@ -1,0 +1,6 @@
+[browser]
+# 不傳送使用統計給 Streamlit 官方
+gatherUsageStats = false
+
+[server]
+port = 8501

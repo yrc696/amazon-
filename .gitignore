@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.bak
+.env
+.streamlit/secrets.toml
+reports/
+*.db
+*.sqlite
+ql -U amazon -d amazon_orders -h localhostQ
